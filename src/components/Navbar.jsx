@@ -28,7 +28,7 @@ const Navbar = () => {
       <div className="container mx-auto px-6 flex justify-between items-center">
         {/* Logo */}
         <div className="text-2xl font-black tracking-tighter cursor-pointer text-primary">
-          AURA<span className="text-accent">.</span>
+          HAEROS<span className="text-accent">.</span>
         </div>
 
         {/* Desktop Links */}

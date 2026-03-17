@@ -9,7 +9,7 @@ const Footer = () => {
           {/* Brand Col */}
           <div className="lg:col-span-2">
             <div className="text-3xl font-black tracking-tighter text-white mb-6">
-              AURA<span className="text-accent">.</span>
+              HAEROS<span className="text-accent">.</span>
             </div>
             <p className="mb-8 max-w-sm leading-relaxed">
               Premium performance sportswear engineered for athletes who demand the absolute best from themselves and their gear.
@@ -61,7 +61,7 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
-          <p>&copy; {new Date().getFullYear()} AURA Athletics. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} HAEROS Athletics. All rights reserved.</p>
           <div className="flex space-x-6">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>

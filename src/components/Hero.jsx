@@ -20,7 +20,7 @@ const Hero = () => {
           </div>
           
           <h1 className="text-5xl md:text-7xl font-black text-primary leading-[1.1] tracking-tight">
-            Engineered For \n<span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Performance</span>
+            Engineered For <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Performance</span>
           </h1>
           
           <p className="text-lg md:text-xl text-gray-600 max-w-lg leading-relaxed">
