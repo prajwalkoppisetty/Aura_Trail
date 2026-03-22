@@ -5,13 +5,36 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --primary: #000000;
+    --accent: #BBDD00;
+    --secondary: #6D28D9;
+    --background: #FFFFFF;
+    --text: #050505;
+    --muted: #6B7280;
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.4);
+  }
+  .dark {
+    --primary: #FFFFFF;
+    --accent: #E0FF00;
+    --secondary: #8B5CF6;
+    --background: #000000;
+    --text: #F8FAFC;
+    --muted: #9CA3AF;
+    --glass-bg: rgba(15, 15, 20, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+  }
+  
   body {
-    @apply bg-background text-text font-sans antialiased overflow-x-hidden;
+    @apply bg-background text-text font-sans antialiased overflow-x-hidden transition-colors duration-300;
   }
 }
 
 @layer utilities {
   .glassmorphism {
-    @apply bg-white/70 backdrop-blur-md border border-white/20;
+    background-color: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
   }
 }

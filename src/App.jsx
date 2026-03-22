@@ -2,6 +2,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import CollectionCarousel from './components/CollectionCarousel';
 import Products from './components/Products';
+import ExploreMens from './components/ExploreMens';
 import Story from './components/Story';
 import VideoSection from './components/VideoSection';
 import Testimonials from './components/Testimonials';
@@ -15,11 +16,12 @@ function App() {
       <Navbar />
       <main>
         <Hero />
-        <CollectionCarousel />
         <Products />
+        <ExploreMens />
+        <CollectionCarousel />
+        <Testimonials />
         <Story />
         <VideoSection />
-        <Testimonials />
         <Community />
         <CTA />
       </main>
